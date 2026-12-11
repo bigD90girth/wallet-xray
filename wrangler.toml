@@ -1,0 +1,8 @@
+name = "wallet-xray"
+compatibility_date = "2026-12-01"
+pages_build_output_dir = "dist"
+
+# Production secret (set in Cloudflare dashboard or via CLI, never commit it):
+#   npx wrangler pages secret put CG_API_KEY --project-name wallet-xray
+# Local dev: put CG_API_KEY in .dev.vars (gitignored) and run `npm run pages:dev`
+# after `npm run build`.
